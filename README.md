@@ -79,31 +79,25 @@ The application generates the following outputs based on the trained machine lea
 ---
 
 ## 🏗️ Project Structure
-
+Credit-Risk-Modeling/
+│
 ├── app/
-│ ├── main.py
-│ ├── prediction_helper.py
-│ └── artifacts/
-│ └── model_data.joblib
+│   ├── main.py
+│   ├── prediction_helper.py
+│   └── artifacts/
+│       └── model_data.joblib
 │
 ├── dataset/
 ├── requirements.txt
 └── README.md
 
-
-
----
-
 ## ⚙️ Installation (Local Setup)
-
 git clone https://github.com/AIAAYUSH/Credit-Risk-Modeling.git
-
 cd Credit-Risk-Modeling
-
 pip install -r requirements.txt
 streamlit run app/main.py
 
----
+Then open: http://localhost:8501 in your browser
 
 
 ---
