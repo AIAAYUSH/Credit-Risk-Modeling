@@ -79,7 +79,6 @@ The application generates the following outputs based on the trained machine lea
 ---
 
 ## 🏗️ Project Structure
-
 Credit-Risk-Modeling/
 │
 ├── app/
@@ -92,7 +91,7 @@ Credit-Risk-Modeling/
 ├── requirements.txt
 └── README.md
 
-
+---
 ## ⚙️ Installation (Local Setup)
 
 ```bash
